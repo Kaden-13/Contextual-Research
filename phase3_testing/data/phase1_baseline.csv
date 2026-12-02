@@ -1,0 +1,7 @@
+Participant_ID,Experience,Task_ID,Task,Time_sec,Task_Success,Assisted,Ease_1to5,Confidence_1to5,Source
+P1,"Novice, registered once",T1,Find a class,900,1,0,1,,02_user_research/raw_notes/P1_notes.md
+P1,"Novice, registered once",T2,"Choose a section that fits a schedule (after 1 PM or online, open seats)",1200,1,1,1,2,02_user_research/raw_notes/P1_notes.md
+P1,"Novice, registered once",T3,Check eligibility and find how to add,,1,0,1,,02_user_research/raw_notes/P1_notes.md
+P2,"Experienced, registered 5 times",T1,Find a class,300,1,0,4,,02_user_research/raw_notes/P2_notes.md
+P2,"Experienced, registered 5 times",T2,"Choose a section that fits a schedule (after 1 PM or online, open seats)",600,1,0,4,5,02_user_research/raw_notes/P2_notes.md
+P2,"Experienced, registered 5 times",T3,Check eligibility and find how to add,,1,0,4,,02_user_research/raw_notes/P2_notes.md
