@@ -1,0 +1,100 @@
+/* ==========================================================================
+   Design tokens: Weber State Registration, Phase 3
+   Every color pair used for text or UI parts is checked in
+   ../../design_system/contrast_results.csv (WCAG 2.1 SC 1.4.3 and 1.4.11).
+   ========================================================================== */
+
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 400; font-style: normal; font-display: swap;
+  src: url("../fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 400; font-style: italic; font-display: swap;
+  src: url("../fonts/atkinson-hyperlegible-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 700; font-style: normal; font-display: swap;
+  src: url("../fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 600; font-display: swap;
+  src: url("../fonts/bricolage-grotesque-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 700; font-display: swap;
+  src: url("../fonts/bricolage-grotesque-latin-700-normal.woff2") format("woff2"); }
+
+:root {
+  /* ---------- Primary: Weber purple ---------- */
+  --purple-900: #2a1446;
+  --purple-800: #3a1d5f;
+  --purple-700: #492365;   /* primary actions, links */
+  --purple-600: #5c2f80;   /* hover */
+  --purple-200: #d9cce8;
+  --purple-100: #efe9f6;   /* selected chips, current nav tint */
+  --purple-050: #f8f5fb;
+
+  /* ---------- Secondary: teal (info, focus on light) ---------- */
+  --teal-800: #0b4f5c;
+  --teal-700: #0e6475;
+  --teal-100: #e2f1f3;
+
+  /* ---------- Neutrals ---------- */
+  --gray-900: #1c1a22;     /* body text */
+  --gray-700: #46424f;     /* secondary text */
+  --gray-600: #5e5a68;     /* hints, captions */
+  --gray-500: #77737f;     /* control borders (3:1 on white) */
+  --gray-300: #cfccd6;     /* dividers only, not for meaning */
+  --gray-200: #e4e2e9;
+  --gray-100: #f3f2f6;     /* page background */
+  --white: #ffffff;
+
+  /* ---------- Semantic ---------- */
+  --success-700: #1b6b3a;  --success-100: #e6f4eb;
+  --error-700:   #b3261e;  --error-100:   #fcebea;
+  --warning-700: #7a4a00;  --warning-100: #fff3d6;  --warning-500: #a87200;
+  --info-700:    var(--teal-700); --info-100: var(--teal-100);
+
+  /* ---------- Roles ---------- */
+  --text: var(--gray-900);
+  --text-soft: var(--gray-700);
+  --text-hint: var(--gray-600);
+  --bg: var(--gray-100);
+  --surface: var(--white);
+  --border: var(--gray-300);
+  --border-control: var(--gray-500);
+  --link: var(--purple-700);
+  --link-hover: var(--purple-900);
+  --focus: var(--teal-800);
+  --focus-on-dark: #ffd666;
+  --disabled-bg: var(--gray-200);
+  --disabled-text: var(--gray-600);
+
+  /* ---------- Typography (1.25 ratio, 16px base) ---------- */
+  --font-body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --font-head: "Bricolage Grotesque", "Atkinson Hyperlegible", system-ui, sans-serif;
+  --fs-sm:   0.875rem;   /* 14px  captions, badges */
+  --fs-base: 1rem;       /* 16px  body, controls */
+  --fs-md:   1.125rem;   /* 18px  lede, card titles */
+  --fs-lg:   1.25rem;    /* 20px  h3 */
+  --fs-xl:   1.5625rem;  /* 25px  h2 */
+  --fs-2xl:  1.953rem;   /* 31px  h1 */
+  --lh-tight: 1.2;
+  --lh-body: 1.55;
+
+  /* ---------- Spacing (4px base, 8px grid) ---------- */
+  --sp-1: 0.25rem;  /* 4  */
+  --sp-2: 0.5rem;   /* 8  */
+  --sp-3: 0.75rem;  /* 12 */
+  --sp-4: 1rem;     /* 16 */
+  --sp-5: 1.5rem;   /* 24 */
+  --sp-6: 2rem;     /* 32 */
+  --sp-7: 3rem;     /* 48 */
+  --sp-8: 4rem;     /* 64 */
+
+  /* ---------- Shape and motion ---------- */
+  --radius-sm: 4px;
+  --radius: 8px;
+  --radius-lg: 12px;
+  --shadow-1: 0 1px 2px rgba(28, 26, 34, 0.08), 0 1px 3px rgba(28, 26, 34, 0.06);
+  --shadow-2: 0 8px 24px rgba(28, 26, 34, 0.18);
+  --target-min: 44px;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --dur: 150ms;
+  --content-max: 76rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur: 0ms; }
+}

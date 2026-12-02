@@ -1,0 +1,10 @@
+{
+  "T1_completed_keyboard_only": true,
+  "T2_completed_keyboard_only": true,
+  "dialog_traps_focus": true,
+  "key_presses_T1": 42,
+  "key_presses_T2": 29,
+  "focus_stops_checked": 72,
+  "stops_without_visible_ring": 0,
+  "no_ring_examples": []
+}

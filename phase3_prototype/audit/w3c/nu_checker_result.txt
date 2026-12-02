@@ -1,0 +1,5 @@
+Nu Html Checker 26.11.28 (vnu.jar, same engine as https://validator.w3.org/nu/)
+Files: index.html, styleguide.html, and audit/dom_snapshots/*.html (rendered DOM of 23 states)
+
+Document checking completed. No errors found.
+exit=0

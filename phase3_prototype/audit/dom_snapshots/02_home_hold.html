@@ -1,0 +1,377 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registration Home | Weber State Registration prototype</title>
+  <meta name="description" content="Phase 3 high fidelity prototype of a redesigned Weber State class registration flow.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="proto-banner">
+      <p>Class project prototype with sample data. Nothing you do here changes a real schedule.</p>
+    </div>
+    <div class="site-header__bar">
+      <a class="brand" href="#/home">
+        <span class="brand__mark" aria-hidden="true">W</span>
+        <span class="brand__name">Weber State Registration</span>
+      </a>
+
+      <div class="term-picker">
+        <label for="term-select" class="term-picker__label">Term</label>
+        <select id="term-select" class="control control--on-dark">
+          <option value="2027SP">Spring 2027</option>
+          <option value="2027SU">Summer 2027</option>
+        </select>
+      </div>
+
+      <nav class="utility-nav" aria-label="Help and account">
+        <ul>
+          <li><a href="#/help">Help and Glossary</a></li>
+          <li><a href="#/help?section=advisor">Contact My Advisor</a></li>
+          <li><a href="#/signout">Sign Out</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="global-nav">
+        <span class="menu-toggle__icon" aria-hidden="true"></span>
+        <span>Menu</span>
+      </button>
+    </div>
+
+    <nav class="global-nav" id="global-nav" aria-label="Main">
+      <ul class="global-nav__list">
+        <li><a href="#/home" data-route="home" aria-current="page">Registration Home</a></li>
+        <li><a href="#/find" data-route="find">Find Classes</a></li>
+        <li><a href="#/schedule" data-route="schedule">My Schedule <span class="badge" id="nav-badge" hidden="">0<span class="visually-hidden"> pending</span></span></a></li>
+        <li><a href="#/degree" data-route="degree">My Degree</a></li>
+        <li><a href="#/finances" data-route="finances">Finances</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol id="breadcrumb-list"><li><span aria-current="page">Registration Home</span></li></ol>
+  </nav>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ===================== W1 REGISTRATION HOME ===================== -->
+    <section class="view" id="view-home" data-view="home" aria-labelledby="h-home">
+      <h1 id="h-home" tabindex="-1">Registration Home</h1>
+      <p class="lede">Hi, Sample Student. Here is where you stand for <span data-term-name="">Spring 2027</span>.</p>
+
+      <div class="status-grid">
+        <article class="status-card status-card--ok" aria-labelledby="h-window">
+          <h2 id="h-window" class="status-card__title">Registration window</h2>
+          <p id="home-window" class="status-card__value">Open now</p>
+          <p id="home-window-note" class="status-card__note">Registration is open. Your registration date was November 9, 2026.</p>
+        </article>
+
+        <article class="status-card status-card--bad" aria-labelledby="h-holds">
+          <h2 id="h-holds" class="status-card__title">Holds</h2>
+          <p id="home-holds" class="status-card__value">1 hold: Advising</p>
+          <p id="home-holds-note" class="status-card__note">Meet with your advisor before you can register. <a class="text-link" href="#/help?section=advisor">Contact My Advisor</a></p>
+        </article>
+
+        <article class="status-card" aria-labelledby="h-home-sched">
+          <h2 id="h-home-sched" class="status-card__title">My schedule</h2>
+          <p id="home-sched" class="status-card__value">2 registered, 0 pending</p>
+          <p class="status-card__note"><a href="#/schedule" class="text-link">Review my schedule</a></p>
+        </article>
+      </div>
+
+      <div class="home-actions">
+        <a href="#/find" class="btn btn--primary">Find classes</a>
+        <a href="#/degree" class="btn btn--secondary">Check my degree progress</a>
+      </div>
+
+      <section class="panel" aria-labelledby="h-deadlines">
+        <h2 id="h-deadlines">Important dates for <span data-term-name="">Spring 2027</span></h2>
+        <dl id="deadline-list" class="deadline-list"><dt>Classes start</dt><dd>January 11, 2027</dd><dt>Last day to drop with a 100% refund</dt><dd>January 25, 2027</dd><dt>Last day to drop without a W on your transcript</dt><dd>January 25, 2027</dd><dt>Last day to withdraw (W grade)</dt><dd>March 26, 2027</dd></dl>
+      </section>
+    </section>
+
+    <!-- ===================== W2 FIND CLASSES ===================== -->
+    <section class="view" id="view-find" data-view="find" aria-labelledby="h-find" hidden="">
+      <h1 id="h-find" tabindex="-1">Find Classes</h1>
+      <p class="lede">Search by subject, narrow by the days and times you can attend, then add sections to your schedule.</p>
+
+      <div id="find-closed" class="notice notice--info" hidden="">
+        <p id="find-closed-text"></p>
+      </div>
+
+      <div class="find-layout">
+        <div class="find-main">
+          <form id="search-form" class="search-form panel" role="search" aria-label="Class search" novalidate="">
+            <div class="search-form__row">
+              <div class="field">
+                <label for="subject" class="field__label">Subject <span class="field__req">(required)</span></label>
+                <select id="subject" name="subject" class="control" aria-describedby="subject-error" required="">
+                  <option value="">Choose a subject</option>
+                <option value="CS">Computer Science (CS)</option><option value="MATH">Mathematics (MATH)</option><option value="ENGL">English (ENGL)</option><option value="COMM">Communication (COMM)</option></select>
+                <p id="subject-error" class="field-error" hidden=""></p>
+              </div>
+
+              <div class="field">
+                <label for="course-number" class="field__label">Course number <span class="field__opt">(optional)</span></label>
+                <div class="control-wrap">
+                  <input id="course-number" name="courseNumber" class="control" type="text" inputmode="numeric" autocomplete="off" maxlength="4" aria-describedby="course-number-hint course-number-error course-number-ok" style="">
+                  <span class="control-wrap__ok" id="course-number-ok" hidden="">Looks good</span>
+                </div>
+                <p id="course-number-hint" class="field__hint">4 digits, for example 4110</p>
+                <p id="course-number-error" class="field-error" hidden=""></p>
+              </div>
+            </div>
+
+            <fieldset class="chip-group" aria-describedby="days-hint">
+              <legend class="field__label">Days I can attend</legend>
+              <p id="days-hint" class="field__hint">Leave all checked to see every day.</p>
+              <div class="chip-group__options">
+                <label class="chip" for="f-days-m"><input type="checkbox" id="f-days-m" name="days" value="M" checked="" style=""> <span>Mon</span></label>
+                <label class="chip" for="f-days-t"><input type="checkbox" id="f-days-t" name="days" value="T" checked="" style=""> <span>Tue</span></label>
+                <label class="chip" for="f-days-w"><input type="checkbox" id="f-days-w" name="days" value="W" checked="" style=""> <span>Wed</span></label>
+                <label class="chip" for="f-days-r"><input type="checkbox" id="f-days-r" name="days" value="R" checked="" style=""> <span>Thu</span></label>
+                <label class="chip" for="f-days-f"><input type="checkbox" id="f-days-f" name="days" value="F" checked="" style=""> <span>Fri</span></label>
+                <label class="chip" for="f-online-online"><input type="checkbox" id="f-online-online" name="online" value="online" checked="" style=""> <span>Online</span></label>
+              </div>
+            </fieldset>
+
+            <div class="search-form__row search-form__row--wrap">
+              <fieldset class="chip-group">
+                <legend class="field__label">Time of day</legend>
+                <div class="chip-group__options">
+                  <label class="chip" for="f-tod-morning"><input type="checkbox" id="f-tod-morning" name="tod" value="morning" checked="" style=""> <span>Morning</span></label>
+                  <label class="chip" for="f-tod-afternoon"><input type="checkbox" id="f-tod-afternoon" name="tod" value="afternoon" checked="" style=""> <span>Afternoon</span></label>
+                  <label class="chip" for="f-tod-evening"><input type="checkbox" id="f-tod-evening" name="tod" value="evening" checked="" style=""> <span>Evening</span></label>
+                </div>
+              </fieldset>
+
+              <fieldset class="chip-group">
+                <legend class="field__label">Seats</legend>
+                <div class="chip-group__options">
+                  <label class="chip" for="open-only"><input type="checkbox" name="openOnly" id="open-only" style=""> <span>Only open sections</span></label>
+                </div>
+              </fieldset>
+            </div>
+
+            <p id="filter-error" class="field-error" hidden=""></p>
+
+            <div class="search-form__actions">
+              <button type="submit" id="search-btn" class="btn btn--primary">
+                <span class="btn__spinner" aria-hidden="true"></span>
+                <span class="btn__label">Search</span>
+              </button>
+              <button type="button" id="clear-btn" class="btn btn--ghost">Clear filters</button>
+            </div>
+          </form>
+
+          <section class="results" aria-labelledby="h-results">
+            <h2 id="h-results" class="results__heading" tabindex="-1">Results</h2>
+            <p id="results-status" class="results__status" role="status">Choose a subject and select Search to see sections.</p>
+            <div id="results" class="results__body" aria-busy="false"></div>
+          </section>
+        </div>
+
+        <aside class="sched-aside panel" aria-labelledby="h-aside">
+          <h2 id="h-aside">My Schedule</h2>
+          <p id="aside-summary" class="sched-aside__summary">No pending classes. Add a section to start.</p>
+          <ul id="aside-list" class="sched-aside__list"><li><strong>ENGL 1010</strong> <span class="pill pill--registered">Registered</span>
+        <span class="when">Mon and Wed, 11:30 AM to 12:20 PM</span></li><li><strong>COMM 1020</strong> <span class="pill pill--registered">Registered</span>
+        <span class="when">Tue and Thu, 9:00 to 10:20 AM</span></li></ul>
+          <p class="sched-aside__credits" id="aside-credits">6 credit hours (limit 20)</p>
+          <a href="#/schedule" class="btn btn--primary btn--block" id="aside-review">Go to My Schedule</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== W4 MY SCHEDULE ===================== -->
+    <section class="view" id="view-schedule" data-view="schedule" aria-labelledby="h-schedule" hidden="">
+      <h1 id="h-schedule" tabindex="-1">My Schedule: review and register</h1>
+      <p class="lede">Classes you add stay <strong>Pending</strong> until you register for them. Your seat is only saved once a class shows <strong>Registered</strong>.</p>
+
+      <section class="panel" aria-labelledby="h-pending">
+        <h2 id="h-pending">Pending: not registered yet <span id="pending-count" class="count"></span></h2>
+        <p class="panel__note">These classes are saved, but you do not have a seat yet.</p>
+        <div id="pending-wrap"></div>
+
+        <form id="register-form" class="register-form" novalidate="" aria-busy="false">
+          <div class="notice notice--warning drop-rule">
+            <p><strong>Before you register:</strong> Weber State does not drop you for not paying or not attending. You are charged for every class you are registered in until you drop it.</p>
+          </div>
+          <div class="check-row" id="agree-row">
+            <label class="check" for="agree">
+              <input type="checkbox" id="agree" name="agree" aria-describedby="agree-error" style="">
+              <span>I understand that registering adds tuition and fees for these classes to my student account.</span>
+            </label>
+          </div>
+          <p id="agree-error" class="field-error" hidden=""></p>
+          <p id="register-blocked" class="action-note" hidden=""></p>
+
+          <div class="form-actions">
+            <button type="submit" id="register-btn" class="btn btn--primary">
+              <span class="btn__spinner" aria-hidden="true"></span>
+              <span class="btn__label">Register for 0 classes</span>
+            </button>
+            <a href="#/find" class="btn btn--secondary">Add another class</a>
+          </div>
+          <p id="register-status" class="submit-status" hidden=""></p>
+        </form>
+      </section>
+
+      <section class="panel" aria-labelledby="h-registered">
+        <h2 id="h-registered">Registered <span id="registered-count" class="count"></span></h2>
+        <p class="panel__note">You have a seat in these classes. Use Drop to give up a seat.</p>
+        <div id="registered-wrap"></div>
+        <div id="dropped-wrap"></div>
+      </section>
+
+      <section class="panel" id="waitlist-panel" aria-labelledby="h-waitlist" hidden="">
+        <h2 id="h-waitlist">Waitlisted</h2>
+        <div id="waitlist-wrap"></div>
+      </section>
+
+      <section class="panel" aria-labelledby="h-week">
+        <h2 id="h-week">Week view</h2>
+        <p class="panel__note">Striped blocks are Pending. Solid blocks are Registered. The same times are listed in the tables above.</p>
+        <div id="week-grid" class="week" aria-hidden="true"></div>
+        <p id="week-online" class="panel__note"></p>
+      </section>
+    </section>
+
+    <!-- ===================== W5 REGISTRATION RESULTS ===================== -->
+    <section class="view" id="view-results" data-view="results" aria-labelledby="h-reg-results" hidden="">
+      <h1 id="h-reg-results" tabindex="-1">Registration results</h1>
+      <div id="reg-summary" class="notice"></div>
+      <ul id="reg-list" class="reg-list"></ul>
+      <div class="form-actions">
+        <a href="#/schedule" class="btn btn--primary">Go to My Schedule</a>
+        <a href="#/find" class="btn btn--secondary">Find more classes</a>
+      </div>
+    </section>
+
+    <!-- ===================== W6 MY DEGREE ===================== -->
+    <section class="view" id="view-degree" data-view="degree" aria-labelledby="h-degree" hidden="">
+      <h1 id="h-degree" tabindex="-1">My Degree</h1>
+      <p class="lede">BS Computer Science. See what you have finished, what you are registered for, and what you still need.</p>
+      <div id="degree-highlight" class="notice notice--warning" hidden=""></div>
+      <div id="degree-groups"></div>
+    </section>
+
+    <!-- ===================== FINANCES ===================== -->
+    <section class="view" id="view-finances" data-view="finances" aria-labelledby="h-finances" hidden="">
+      <h1 id="h-finances" tabindex="-1">Finances</h1>
+      <p class="lede">Estimated tuition for <span data-term-name="">Spring 2027</span> based on your registered classes. Pending classes are not charged.</p>
+      <section class="panel" aria-labelledby="h-estimate">
+        <h2 id="h-estimate">Estimate</h2>
+        <dl class="deadline-list" id="finance-list"></dl>
+        <p class="panel__note">Sample rates for the prototype. Real charges appear on your student account.</p>
+      </section>
+    </section>
+
+    <!-- ===================== HELP ===================== -->
+    <section class="view" id="view-help" data-view="help" aria-labelledby="h-help" hidden="">
+      <h1 id="h-help" tabindex="-1">Help and Glossary</h1>
+      <section class="panel" aria-labelledby="h-glossary">
+        <h2 id="h-glossary">Words you will see</h2>
+        <dl class="glossary">
+          <dt>Pending</dt><dd>You added the class to your schedule, but you do not have a seat yet. Register to get the seat.</dd>
+          <dt>Registered</dt><dd>You have a seat. Tuition for the class is added to your account.</dd>
+          <dt>Waitlisted</dt><dd>The class is full and you are in line. If a seat opens, you get an email and have 24 hours to register.</dd>
+          <dt>Drop</dt><dd>Gives up your seat. Check the refund dates on Registration Home first.</dd>
+          <dt>CRN</dt><dd>Course Reference Number. A 5 digit number that identifies one section. You do not need it to register here.</dd>
+          <dt>Prerequisite</dt><dd>A class you must finish before you can take another class.</dd>
+        </dl>
+      </section>
+      <section class="panel" id="help-advisor" aria-labelledby="h-advisor" tabindex="-1">
+        <h2 id="h-advisor">Contact my advisor</h2>
+        <p>Computer Science advising: <a class="text-link" href="mailto:cs-advising@example.edu">cs-advising@example.edu</a></p>
+        <p class="panel__note">Sample contact for the prototype.</p>
+      </section>
+    </section>
+
+    <!-- ===================== SIGN OUT ===================== -->
+    <section class="view" id="view-signout" data-view="signout" aria-labelledby="h-signout" hidden="">
+      <h1 id="h-signout" tabindex="-1">Sign out</h1>
+      <p class="lede">Signing out is turned off in this prototype so your test session is not lost.</p>
+      <a href="#/home" class="btn btn--secondary">Back to Registration Home</a>
+    </section>
+
+    <!-- Toast for quick success feedback (text is also announced through the live region) -->
+    <div id="toast" class="toast" hidden=""></div>
+  </main>
+
+  <!-- Drop confirmation dialog (native modal: traps focus, Escape closes) -->
+  <dialog id="drop-dialog" class="dialog" aria-labelledby="drop-title" aria-describedby="drop-desc">
+    <form method="dialog" id="drop-form">
+      <h2 id="drop-title" class="dialog__title">Drop this class?</h2>
+      <div id="drop-desc">
+        <p id="drop-what"></p>
+        <p>You will lose your seat. If the class fills up, you may not get it back.</p>
+        <p class="notice notice--info">Dropping on or before <strong>January 25, 2027</strong> gives a 100% refund and no W on your transcript.</p>
+      </div>
+      <p id="drop-status" class="submit-status" hidden=""></p>
+      <div class="form-actions form-actions--end">
+        <button type="submit" value="cancel" id="drop-cancel" class="btn btn--secondary" autofocus="">Keep class</button>
+        <button type="button" id="drop-confirm" class="btn btn--danger">
+          <span class="btn__spinner" aria-hidden="true"></span>
+          <span class="btn__label">Drop class</span>
+        </button>
+      </div>
+    </form>
+  </dialog>
+
+
+  <!-- Live regions: present and empty at load so screen readers register them -->
+  <div id="sr-polite" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+  <div id="sr-alert" class="visually-hidden" role="alert" aria-atomic="true"></div>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <ul class="footer-links">
+        <li><a href="#/help">Accessibility</a></li>
+        <li><a href="#/home">Registration deadlines</a></li>
+        <li><a href="styleguide.html">Design system</a></li>
+      </ul>
+      <p class="site-footer__fine">HCI Phase 3 prototype by Kaden Donaldson. Not affiliated with or endorsed by Weber State University.</p>
+
+      <details class="proto-controls" id="proto-controls" open="">
+        <summary>Prototype controls (for the moderator)</summary>
+        <div class="proto-controls__body">
+          <div class="field">
+            <label for="ctl-participant" class="field__label">Participant code</label>
+            <input id="ctl-participant" class="control" type="text" maxlength="4" autocomplete="off" placeholder="P01" style="">
+          </div>
+          <div class="field">
+            <label for="ctl-speed" class="field__label">Simulated network</label>
+            <select id="ctl-speed" class="control">
+              <option value="normal">Normal (about 1 to 2 seconds)</option>
+              <option value="slow">Slow (about 4 to 7 seconds)</option>
+            </select>
+          </div>
+          <label class="check" for="ctl-race">
+            <input type="checkbox" id="ctl-race" style="">
+            <span>Someone takes the last seat while registering (shows the waitlist recovery)</span>
+          </label>
+          <label class="check" for="ctl-hold">
+            <input type="checkbox" id="ctl-hold" style="">
+            <span>Student has an advising hold</span>
+          </label>
+          <p class="proto-controls__stat">Events logged this session: <strong id="ctl-count">1</strong></p>
+          <div class="form-actions">
+            <button type="button" id="ctl-download" class="btn btn--secondary">Download session log (CSV)</button>
+            <button type="button" id="ctl-reset" class="btn btn--ghost">Reset for next participant</button>
+          </div>
+        </div>
+      </details>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+
+
+</body></html>

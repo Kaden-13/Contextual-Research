@@ -1,0 +1,55 @@
+Error: The “aria-label” attribute must not be specified on any “span” element unless the element has a “role” value other than “caption”, “code”, “deletion”, “emphasis”, “generic”, “insertion”, “paragraph”, “presentation”, “strong”, “subscript”, or “superscript”.
+From line 48, column 68; to line 48, column 135 in resource audit/dom_snapshots/01_home.html
+Warning: Duplicate “dt” name “January 25, 2027” in “dl” element. Within a single “dl” element, there should not be more than one “dt” element for each name.
+From line 93, column 170; to line 93, column 173 in resource audit/dom_snapshots/01_home.html
+Info: The first occurrence of “dt” name “January 25, 2027” was here.
+From line 93, column 101; to line 93, column 104 in resource audit/dom_snapshots/01_home.html
+Error: The “aria-label” attribute must not be specified on any “span” element unless the element has a “role” value other than “caption”, “code”, “deletion”, “emphasis”, “generic”, “insertion”, “paragraph”, “presentation”, “strong”, “subscript”, or “superscript”.
+From line 48, column 68; to line 48, column 135 in resource audit/dom_snapshots/02_home_hold.html
+Warning: Duplicate “dt” name “January 25, 2027” in “dl” element. Within a single “dl” element, there should not be more than one “dt” element for each name.
+From line 93, column 170; to line 93, column 173 in resource audit/dom_snapshots/02_home_hold.html
+Info: The first occurrence of “dt” name “January 25, 2027” was here.
+From line 93, column 101; to line 93, column 104 in resource audit/dom_snapshots/02_home_hold.html
+Error: The “aria-label” attribute must not be specified on any “span” element unless the element has a “role” value other than “caption”, “code”, “deletion”, “emphasis”, “generic”, “insertion”, “paragraph”, “presentation”, “strong”, “subscript”, or “superscript”.
+From line 48, column 68; to line 48, column 135 in resource audit/dom_snapshots/03_find_empty.html
+Error: The “aria-label” attribute must not be specified on any “span” element unless the element has a “role” value other than “caption”, “code”, “deletion”, “emphasis”, “generic”, “insertion”, “paragraph”, “presentation”, “strong”, “subscript”, or “superscript”.
+From line 48, column 68; to line 48, column 135 in resource audit/dom_snapshots/04_find_validation_errors.html
+Error: The “aria-label” attribute must not be specified on any “span” element unless the element has a “role” value other than “caption”, “code”, “deletion”, “emphasis”, “generic”, “insertion”, “paragraph”, “presentation”, “strong”, “subscript”, or “superscript”.
+From line 48, column 68; to line 48, column 135 in resource audit/dom_snapshots/05_find_loading.html
+Error: The “aria-label” attribute must not be specified on any “span” element unless the element has a “role” value other than “caption”, “code”, “deletion”, “emphasis”, “generic”, “insertion”, “paragraph”, “presentation”, “strong”, “subscript”, or “superscript”.
+From line 48, column 68; to line 48, column 135 in resource audit/dom_snapshots/06_find_results_T1.html
+Error: The “aria-label” attribute must not be specified on any “span” element unless the element has a “role” value other than “caption”, “code”, “deletion”, “emphasis”, “generic”, “insertion”, “paragraph”, “presentation”, “strong”, “subscript”, or “superscript”.
+From line 48, column 68; to line 48, column 125 in resource audit/dom_snapshots/07_find_conflict_and_prereq.html
+Error: The “aria-label” attribute must not be specified on any “span” element unless the element has a “role” value other than “caption”, “code”, “deletion”, “emphasis”, “generic”, “insertion”, “paragraph”, “presentation”, “strong”, “subscript”, or “superscript”.
+From line 48, column 68; to line 48, column 135 in resource audit/dom_snapshots/08_find_term_closed.html
+Error: The “aria-label” attribute must not be specified on any “span” element unless the element has a “role” value other than “caption”, “code”, “deletion”, “emphasis”, “generic”, “insertion”, “paragraph”, “presentation”, “strong”, “subscript”, or “superscript”.
+From line 48, column 88; to line 48, column 145 in resource audit/dom_snapshots/09_schedule_pending.html
+Error: The “aria-label” attribute must not be specified on any “span” element unless the element has a “role” value other than “caption”, “code”, “deletion”, “emphasis”, “generic”, “insertion”, “paragraph”, “presentation”, “strong”, “subscript”, or “superscript”.
+From line 48, column 88; to line 48, column 145 in resource audit/dom_snapshots/10_schedule_confirm_error.html
+Error: The “aria-label” attribute must not be specified on any “span” element unless the element has a “role” value other than “caption”, “code”, “deletion”, “emphasis”, “generic”, “insertion”, “paragraph”, “presentation”, “strong”, “subscript”, or “superscript”.
+From line 48, column 88; to line 48, column 145 in resource audit/dom_snapshots/11_schedule_submitting.html
+Error: The “aria-label” attribute must not be specified on any “span” element unless the element has a “role” value other than “caption”, “code”, “deletion”, “emphasis”, “generic”, “insertion”, “paragraph”, “presentation”, “strong”, “subscript”, or “superscript”.
+From line 48, column 88; to line 48, column 155 in resource audit/dom_snapshots/12_results_success.html
+Error: The “aria-label” attribute must not be specified on any “span” element unless the element has a “role” value other than “caption”, “code”, “deletion”, “emphasis”, “generic”, “insertion”, “paragraph”, “presentation”, “strong”, “subscript”, or “superscript”.
+From line 48, column 88; to line 48, column 155 in resource audit/dom_snapshots/13_results_seat_taken.html
+Error: The “aria-label” attribute must not be specified on any “span” element unless the element has a “role” value other than “caption”, “code”, “deletion”, “emphasis”, “generic”, “insertion”, “paragraph”, “presentation”, “strong”, “subscript”, or “superscript”.
+From line 48, column 88; to line 48, column 155 in resource audit/dom_snapshots/14_drop_dialog_T2.html
+Error: The “aria-label” attribute must not be specified on any “span” element unless the element has a “role” value other than “caption”, “code”, “deletion”, “emphasis”, “generic”, “insertion”, “paragraph”, “presentation”, “strong”, “subscript”, or “superscript”.
+From line 48, column 88; to line 48, column 155 in resource audit/dom_snapshots/15_after_drop.html
+Error: The “aria-label” attribute must not be specified on any “span” element unless the element has a “role” value other than “caption”, “code”, “deletion”, “emphasis”, “generic”, “insertion”, “paragraph”, “presentation”, “strong”, “subscript”, or “superscript”.
+From line 48, column 68; to line 48, column 135 in resource audit/dom_snapshots/16_degree_prereq.html
+Error: The “aria-label” attribute must not be specified on any “span” element unless the element has a “role” value other than “caption”, “code”, “deletion”, “emphasis”, “generic”, “insertion”, “paragraph”, “presentation”, “strong”, “subscript”, or “superscript”.
+From line 48, column 68; to line 48, column 135 in resource audit/dom_snapshots/17_finances.html
+Error: The “aria-label” attribute must not be specified on any “span” element unless the element has a “role” value other than “caption”, “code”, “deletion”, “emphasis”, “generic”, “insertion”, “paragraph”, “presentation”, “strong”, “subscript”, or “superscript”.
+From line 48, column 68; to line 48, column 135 in resource audit/dom_snapshots/20_mobile_menu.html
+Warning: Duplicate “dt” name “January 25, 2027” in “dl” element. Within a single “dl” element, there should not be more than one “dt” element for each name.
+From line 93, column 170; to line 93, column 173 in resource audit/dom_snapshots/20_mobile_menu.html
+Info: The first occurrence of “dt” name “January 25, 2027” was here.
+From line 93, column 101; to line 93, column 104 in resource audit/dom_snapshots/20_mobile_menu.html
+Error: The “aria-label” attribute must not be specified on any “span” element unless the element has a “role” value other than “caption”, “code”, “deletion”, “emphasis”, “generic”, “insertion”, “paragraph”, “presentation”, “strong”, “subscript”, or “superscript”.
+From line 48, column 68; to line 48, column 135 in resource audit/dom_snapshots/21_mobile_results.html
+Error: The “aria-label” attribute must not be specified on any “span” element unless the element has a “role” value other than “caption”, “code”, “deletion”, “emphasis”, “generic”, “insertion”, “paragraph”, “presentation”, “strong”, “subscript”, or “superscript”.
+From line 48, column 88; to line 48, column 145 in resource audit/dom_snapshots/22_mobile_schedule.html
+Error: The “aria-label” attribute must not be specified on any “span” element unless the element has a “role” value other than “caption”, “code”, “deletion”, “emphasis”, “generic”, “insertion”, “paragraph”, “presentation”, “strong”, “subscript”, or “superscript”.
+From line 48, column 88; to line 48, column 155 in resource audit/dom_snapshots/23_mobile_drop_dialog.html
+Document checking completed.

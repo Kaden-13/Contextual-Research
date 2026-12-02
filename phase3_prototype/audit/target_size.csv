@@ -1,0 +1,99 @@
+state,tag,id,name,w,h,inline,pass
+01_home,a,,Skip to main content,190.2,48.8,False,True
+01_home,a,,W Weber State Registration,293.4,44,False,True
+01_home,select,term-select,Spring 2027 Summer 2027,168,44,False,True
+01_home,a,,Help and Glossary,128.1,44,False,True
+01_home,a,,Sign Out,69.9,44,False,True
+01_home,a,,Find Classes,128.9,52,False,True
+01_home,a,,My Degree,112.5,52,False,True
+01_home,a,,Finances,98.7,52,False,True
+01_home,a,,Review my schedule,134.8,44,False,True
+01_home,a,,Check my degree progress,254.4,44,False,True
+01_home,a,,Accessibility,87.7,44,False,True
+01_home,a,,Registration deadlines,157.7,44,False,True
+01_home,a,,Design system,103.1,44,False,True
+01_home,button,ctl-download,ctl-download,265.1,44,False,True
+01_home,button,ctl-reset,ctl-reset,246.5,44,False,True
+02_home_hold,a,,Contact My Advisor,129.6,44,False,True
+03_find_empty,a,,Registration Home,115.3,44,False,True
+03_find_empty,input,f-tod-morning,morning,116.5,44,False,True
+03_find_empty,input,f-tod-afternoon,afternoon,130,44,False,True
+03_find_empty,input,f-tod-evening,evening,114.5,44,False,True
+03_find_empty,input,open-only,on,181.7,44,False,True
+03_find_empty,button,search-btn,Search,103.2,44,False,True
+03_find_empty,button,clear-btn,Clear filters,142.3,44,False,True
+03_find_empty,a,aside-review,Go to My Schedule,270,44,False,True
+04_find_validation_errors,input,f-days-t,T,63.1,44,False,True
+04_find_validation_errors,input,f-days-w,W,68.4,44,False,True
+04_find_validation_errors,input,f-days-r,R,64.2,44,False,True
+04_find_validation_errors,input,f-days-f,F,55.9,44,False,True
+04_find_validation_errors,input,f-online-online,online,85.1,44,False,True
+06_find_results_T1,input,f-days-m,M,67.8,44,False,True
+06_find_results_T1,button,,Join waitlist CS 4110 section 002,145.7,44,False,True
+06_find_results_T1,button,,Details for CS 4110 section 002 ▾,129.6,44,False,True
+06_find_results_T1,button,,Add to my schedule CS 4110 section 003,202.9,44,False,True
+06_find_results_T1,button,,Details for CS 4110 section 003 ▾,129.6,44,False,True
+06_find_results_T1,button,,Add to my schedule CS 4110 section 601,202.9,44,False,True
+06_find_results_T1,button,,Details for CS 4110 section 601 ▾,129.6,44,False,True
+07_find_conflict_and_prereq,a,,My Schedule 1 pending,159.9,52,False,True
+07_find_conflict_and_prereq,button,,Add to my schedule CS 4110 section 001,202.9,44,False,True
+07_find_conflict_and_prereq,button,,Details for CS 4110 section 001 ▾,129.6,44,False,True
+07_find_conflict_and_prereq,button,,Remove from my schedule CS 4110 section 003,252.7,44,False,True
+07_find_conflict_and_prereq,button,,Add to my schedule CS 4110 section 501,202.9,44,False,True
+07_find_conflict_and_prereq,button,,Details for CS 4110 section 501 ▾,129.6,44,False,True
+07_find_conflict_and_prereq,button,,Add to my schedule CS 3100 section 001,202.9,44,False,True
+07_find_conflict_and_prereq,button,,Details for CS 3100 section 001 ▾,129.6,44,False,True
+07_find_conflict_and_prereq,button,,Add to my schedule CS 3100 section 002,202.9,44,False,True
+07_find_conflict_and_prereq,button,,Details for CS 3100 section 002 ▾,129.6,44,False,True
+07_find_conflict_and_prereq,button,,Remove CS 4110 and add this one,293.4,44,False,True
+07_find_conflict_and_prereq,button,,Add to my schedule CS 4230 section 001,202.9,44,False,True
+07_find_conflict_and_prereq,button,,Details for CS 4230 section 001 ▾,129.6,44,False,True
+07_find_conflict_and_prereq,a,,See CS 3100 in My Degree,176.4,44,False,True
+09_schedule_pending,button,,Remove CS 4110 section 003,96.1,44,False,True
+09_schedule_pending,a,,Add another class,189,44,False,True
+09_schedule_pending,button,,Drop ENGL 1010 section 004,71.6,44,False,True
+09_schedule_pending,button,,Drop COMM 1020 section 002,71.6,44,False,True
+11_schedule_submitting,button,register-btn,Registering,165.3,44,False,True
+12_results_success,a,,My Schedule,78.1,44,False,True
+12_results_success,a,,Go to My Schedule,194.1,44,False,True
+12_results_success,a,,Find more classes,189.8,44,False,True
+13_results_seat_taken,button,,Join waitlist for CS 4110 section 003,145.7,44,False,True
+13_results_seat_taken,a,,Find another section of CS 4110,207,44,False,True
+14_drop_dialog_T2,button,drop-cancel,Keep class,134.3,44,False,True
+14_drop_dialog_T2,button,drop-confirm,Drop class,132.2,44,False,True
+15_after_drop,a,,Find classes,87.3,44,False,True
+16_degree_prereq,a,,Find sections of CS 3100,101.3,44,False,True
+16_degree_prereq,a,,Find sections of CS 4110,101.3,44,False,True
+16_degree_prereq,a,,Find sections of MATH 1210,101.3,44,False,True
+18_help,a,,cs-advising@example.edu,195,44,False,True
+19_styleguide,a,,Open the prototype,135.4,44,False,True
+19_styleguide,button,,Search,103.2,44,False,True
+19_styleguide,button,,Working,139.1,44,False,True
+19_styleguide,button,,Add another class,144.9,58.4,False,True
+19_styleguide,button,,Clear filters,142.3,44,False,True
+19_styleguide,button,,Drop class,132.2,44,False,True
+19_styleguide,button,,Drop,87.6,44,False,True
+19_styleguide,button,,Added,122.8,44,False,True
+19_styleguide,input,sg-a,4110,670.8,44.8,False,True
+19_styleguide,input,sg-b,4110,479.2,44.8,False,True
+19_styleguide,input,sg-c,4110,670.8,44.8,False,True
+19_styleguide,input,sg-d,4110,479.2,44.8,False,True
+19_styleguide,input,sg-e,41,670.8,44.8,False,True
+19_styleguide,input,sg-f,4110,479.2,44.8,False,True
+19_styleguide,input,sg-c1,on,90.6,44,False,True
+19_styleguide,input,sg-c2,on,79.3,44,False,True
+19_styleguide,input,sg-c3,on,121.3,44,False,True
+19_styleguide,input,sg-c4,on,99.1,44,False,True
+19_styleguide,input,sg-c5,on,102.6,44,False,True
+19_styleguide,input,sg-k1,on,1166,44,False,True
+19_styleguide,input,sg-k2,on,1166,44,False,True
+19_styleguide,input,sg-k3,on,1166,44,False,True
+20_mobile_menu,summary,,Prototype controls (for the moderator),356,48.8,False,True
+20_mobile_menu,input,ctl-participant,ctl-participant,324,44.8,False,True
+20_mobile_menu,select,ctl-speed,normal,324,44,False,True
+20_mobile_menu,input,ctl-race,on,324,90.4,False,True
+20_mobile_menu,input,ctl-hold,on,324,44,False,True
+20_mobile_menu,button,menu-toggle,Menu,94.8,44,False,True
+21_mobile_results,select,subject,Choose a subject Computer Science (CS) Mathematics (MATH) En,324,44,False,True
+21_mobile_results,input,course-number,4110,324,44.8,False,True
+22_mobile_schedule,input,agree,on,324,90.4,False,True

@@ -1,0 +1,33 @@
+id,type,explicit,text
+term-select,select-one,True,Term
+subject,select-one,True,Subject (required)
+course-number,text,True,Course number (optional)
+f-days-m,checkbox,True,Mon
+f-days-t,checkbox,True,Tue
+f-days-w,checkbox,True,Wed
+f-days-r,checkbox,True,Thu
+f-days-f,checkbox,True,Fri
+f-online-online,checkbox,True,Online
+f-tod-morning,checkbox,True,Morning
+f-tod-afternoon,checkbox,True,Afternoon
+f-tod-evening,checkbox,True,Evening
+open-only,checkbox,True,Only open sections
+agree,checkbox,True,I understand that registering adds tuition and fees for thes
+ctl-participant,text,True,
+ctl-speed,select-one,True,
+ctl-race,checkbox,True,
+ctl-hold,checkbox,True,
+sg-a,text,True,Default
+sg-b,text,True,Hover
+sg-c,text,True,Focus
+sg-d,text,True,Valid
+sg-e,text,True,Error
+sg-f,text,True,Disabled
+sg-c1,checkbox,True,Default
+sg-c2,checkbox,True,Hover
+sg-c3,checkbox,True,Selected
+sg-c4,checkbox,True,Focus
+sg-c5,checkbox,True,Disabled
+sg-k1,checkbox,True,Unchecked
+sg-k2,checkbox,True,Checked
+sg-k3,checkbox,True,Error

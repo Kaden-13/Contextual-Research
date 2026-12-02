@@ -1,4 +1,20 @@
-# Weber State Registration Usability Audit (Phase 1)
+# Weber State Registration Usability Project
+
+> **Phase 3 live prototype:** https://kaden-13.github.io/Contextual-Research/phase3_prototype/
+> **Design system:** https://kaden-13.github.io/Contextual-Research/phase3_prototype/styleguide.html
+> **Phase 3 Verification Report:** in progress (`phase3_report/`)
+
+## Phase 3: High Fidelity Prototype and Verification
+
+| Folder | Contents |
+| --- | --- |
+| `phase3_prototype/` | Responsive high fidelity prototype source (HTML5, CSS3, JavaScript), see its `README.md` |
+| `phase3_prototype/design_system/` | Typography scale, color palette, spacing grid, component states, contrast checker |
+| `phase3_prototype/audit/` | W3C validation, axe, Lighthouse, target size, keyboard, and label audit results |
+
+---
+
+# Phase 1: Usability Audit
 
 **Author:** Kaden Donaldson
 **Course:** Human Computer Interaction

@@ -1,0 +1,44 @@
+Use,Foreground token,Foreground,Background token,Background,Type,Ratio,Required,Result
+Body text on page,gray-900,#1c1a22,gray-100,#f3f2f6,text,15.44,4.5,Pass
+Body text on card,gray-900,#1c1a22,white,#ffffff,text,17.21,4.5,Pass
+Secondary text on card,gray-700,#46424f,white,#ffffff,text,9.76,4.5,Pass
+Hint text on card,gray-600,#5e5a68,white,#ffffff,text,6.69,4.5,Pass
+Hint text on page,gray-600,#5e5a68,gray-100,#f3f2f6,text,6.00,4.5,Pass
+Link on card,purple-700,#492365,white,#ffffff,text,12.27,4.5,Pass
+Link on page,purple-700,#492365,gray-100,#f3f2f6,text,11.01,4.5,Pass
+Primary button label,white,#ffffff,purple-700,#492365,text,12.27,4.5,Pass
+Primary button hover,white,#ffffff,purple-600,#5c2f80,text,9.66,4.5,Pass
+Primary button pressed,white,#ffffff,purple-900,#2a1446,text,16.32,4.5,Pass
+Secondary button label,purple-700,#492365,white,#ffffff,text,12.27,4.5,Pass
+Secondary button hover,purple-900,#2a1446,purple-100,#efe9f6,text,13.72,4.5,Pass
+Danger button label,white,#ffffff,error-700,#b3261e,text,6.54,4.5,Pass
+Danger button hover,white,#ffffff,#8f1d17,#8f1d17,text,8.91,4.5,Pass
+Danger outline label,error-700,#b3261e,white,#ffffff,text,6.54,4.5,Pass
+Disabled button label,gray-600,#5e5a68,gray-200,#e4e2e9,text,5.21,4.5,Pass
+Header text,white,#ffffff,purple-800,#3a1d5f,text,13.81,4.5,Pass
+Header term label,purple-100,#efe9f6,purple-800,#3a1d5f,text,11.61,4.5,Pass
+Term select on header,white,#ffffff,purple-900,#2a1446,text,16.32,4.5,Pass
+Prototype banner,warning-700,#7a4a00,warning-100,#fff3d6,text,6.78,4.5,Pass
+Nav current item,purple-700,#492365,white,#ffffff,text,12.27,4.5,Pass
+Nav hover,purple-800,#3a1d5f,purple-050,#f8f5fb,text,12.79,4.5,Pass
+Selected chip,purple-800,#3a1d5f,purple-100,#efe9f6,text,11.61,4.5,Pass
+Error text on card,error-700,#b3261e,white,#ffffff,text,6.54,4.5,Pass
+Error text on error tint,error-700,#b3261e,error-100,#fcebea,text,5.67,4.5,Pass
+Success text on success tint,success-700,#1b6b3a,success-100,#e6f4eb,text,5.76,4.5,Pass
+Warning text on warning tint,warning-700,#7a4a00,warning-100,#fff3d6,text,6.78,4.5,Pass
+Info text on info tint,teal-700,#0e6475,teal-100,#e2f1f3,text,5.84,4.5,Pass
+Body text on warning notice,gray-900,#1c1a22,warning-100,#fff3d6,text,15.61,4.5,Pass
+Body text on info notice,gray-900,#1c1a22,teal-100,#e2f1f3,text,14.84,4.5,Pass
+Toast text,white,#ffffff,gray-900,#1c1a22,text,17.21,4.5,Pass
+Registered week block,white,#ffffff,purple-700,#492365,text,12.27,4.5,Pass
+Badge,white,#ffffff,purple-700,#492365,text,12.27,4.5,Pass
+Control border on card,gray-500,#77737f,white,#ffffff,ui,4.62,3.0,Pass
+Control border on page,gray-500,#77737f,gray-100,#f3f2f6,ui,4.15,3.0,Pass
+Focus ring on card,teal-800,#0b4f5c,white,#ffffff,ui,9.18,3.0,Pass
+Focus ring on page,teal-800,#0b4f5c,gray-100,#f3f2f6,ui,8.24,3.0,Pass
+Focus ring on header,focus-on-dark,#ffd666,purple-800,#3a1d5f,ui,9.90,3.0,Pass
+Primary button edge on card,purple-700,#492365,white,#ffffff,ui,12.27,3.0,Pass
+Error field border,error-700,#b3261e,error-100,#fcebea,ui,5.67,3.0,Pass
+Valid field border,success-700,#1b6b3a,white,#ffffff,ui,6.54,3.0,Pass
+Warning notice edge,warning-500,#a87200,white,#ffffff,ui,4.14,3.0,Pass
+Nav current underline,purple-700,#492365,white,#ffffff,ui,12.27,3.0,Pass

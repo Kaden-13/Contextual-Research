@@ -1,0 +1,75 @@
+task,step,key,tag,id,name,focus_ring_visible,note
+T1,1,Tab,a,,Skip to main content,True,
+T1,2,Tab,a,,W Weber State Registration,True,
+T1,3,Tab,select,term-select,Term,True,
+T1,4,Tab,a,,Help and Glossary,True,
+T1,5,Tab,a,,Contact My Advisor,True,
+T1,6,Tab,a,,Sign Out,True,
+T1,7,Tab,a,,Registration Home,True,
+T1,8,Tab,a,,Find Classes,True,
+T1,9,Enter,h1,h-find,Find Classes,True,open Find Classes
+T1,10,Tab,select,subject,Subject (required),True,
+T1,11,ArrowDown,select,subject,Subject (required),True,subject: Computer Science
+T1,12,Tab,input,course-number,Course number (optional),True,
+T1,,type 4110,input,course-number,,,typed course number
+T1,13,Tab,input,f-days-m,Mon,True,
+T1,14,Space,input,f-days-m,Mon,True,uncheck Mon
+T1,15,Tab,input,f-days-t,Tue,True,
+T1,16,Tab,input,f-days-w,Wed,True,
+T1,17,Space,input,f-days-w,Wed,True,uncheck Wed
+T1,18,Tab,input,f-days-r,Thu,True,
+T1,19,Tab,input,f-days-f,Fri,True,
+T1,20,Space,input,f-days-f,Fri,True,uncheck Fri
+T1,21,Tab,input,f-online-online,Online,True,
+T1,22,Tab,input,f-tod-morning,Morning,True,
+T1,23,Tab,input,f-tod-afternoon,Afternoon,True,
+T1,24,Tab,input,f-tod-evening,Evening,True,
+T1,25,Tab,input,open-only,Only open sections,True,
+T1,26,Space,input,open-only,Only open sections,True,only open sections
+T1,27,Tab,button,search-btn,Search,True,
+T1,28,Enter,button,search-btn,Searching,True,search
+T1,29,Tab,button,clear-btn,Clear filters,True,
+T1,30,Tab,button,,Add to my schedule CS 4110 section 003,True,
+T1,31,Enter,button,,Adding CS 4110 section 003,True,add section 003
+T1,32,Tab,button,,Details for CS 4110 section 003 ▾,True,
+T1,33,Tab,a,,My Schedule,True,
+T1,34,Tab,button,,Add to my schedule CS 4110 section 601,True,
+T1,35,Tab,button,,Details for CS 4110 section 601 ▾,True,
+T1,36,Tab,a,aside-review,Review and register (1),True,
+T1,37,Enter,h1,h-schedule,My Schedule: review and register,True,go to My Schedule
+T1,38,Tab,button,,Remove CS 4110 section 003,True,
+T1,39,Tab,input,agree,I understand that registering adds tuition and fees for these classes ,True,
+T1,40,Space,input,agree,I understand that registering adds tuition and fees for these classes ,True,confirm charges
+T1,41,Tab,button,register-btn,Register for 1 class,True,
+T1,42,Enter,button,register-btn,Registering,True,register
+T2,1,Tab,a,,Review my schedule,True,
+T2,2,Tab,a,,Find classes,True,
+T2,3,Tab,a,,Check my degree progress,True,
+T2,4,Tab,a,,Accessibility,True,
+T2,5,Tab,a,,Registration deadlines,True,
+T2,6,Tab,a,,Design system,True,
+T2,7,Tab,summary,,Prototype controls (for the moderator),True,
+T2,8,Tab,body,,,False,
+T2,9,Tab,a,,Skip to main content,True,
+T2,10,Tab,a,,W Weber State Registration,True,
+T2,11,Tab,select,term-select,Term,True,
+T2,12,Tab,a,,Help and Glossary,True,
+T2,13,Tab,a,,Contact My Advisor,True,
+T2,14,Tab,a,,Sign Out,True,
+T2,15,Tab,a,,Registration Home,True,
+T2,16,Tab,a,,Find Classes,True,
+T2,17,Tab,a,,My Schedule,True,
+T2,18,Enter,h1,h-schedule,My Schedule: review and register,True,open My Schedule
+T2,19,Tab,a,,Find classes,True,
+T2,20,Tab,button,,Drop ENGL 1010 section 004,True,
+T2,21,Enter,button,drop-cancel,Keep class,True,open drop dialog
+T2,,(dialog opened),button,drop-cancel,Keep class,True,initial focus in dialog
+T2,22,Tab,button,drop-confirm,Drop class,True,focus stays in dialog?
+T2,23,Tab,button,drop-cancel,Keep class,True,focus stays in dialog?
+T2,24,Tab,button,drop-confirm,Drop class,True,focus stays in dialog?
+T2,25,Tab,button,drop-cancel,Keep class,True,focus stays in dialog?
+T2,26,Escape,button,,Drop ENGL 1010 section 004,True,"Escape closes, focus returns to Drop"
+T2,27,Enter,button,drop-cancel,Keep class,True,reopen dialog
+T2,28,Tab,button,drop-confirm,Drop class,True,
+T2,29,Enter,button,drop-confirm,Dropping,True,confirm drop
+T2,,(after drop),h2,h-registered,Registered (2),True,focus after drop
