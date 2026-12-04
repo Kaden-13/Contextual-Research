@@ -6,7 +6,7 @@ Audit of the Phase 3 prototype across **23 screens and states** (19 desktop at 1
 
 | Check | Tool or method | Result |
 |---|---|---|
-| W3C markup validity | Nu Html Checker 26.11.28 (the engine behind validator.w3.org/nu), run on both source files **and** on the rendered DOM of all 23 states | 0 errors, 0 warnings (`w3c/nu_checker_result.txt`) |
+| W3C markup validity | Official W3C service (validator.w3.org/nu) on the live URL, plus the same checker (Nu 26.11.28) run locally on both source files **and** the rendered DOM of all 23 states | 0 errors, 0 warnings (`w3c/validator_w3_org_live_url.png`, `w3c/nu_checker_result.txt`) |
 | Automated WCAG 2.1 A and AA rules | axe-core 4.14.1 in Chromium, tags wcag2a, wcag2aa, wcag21a, wcag21aa, best-practice | 0 violations in all 23 states (`axe_summary.csv`, `axe/`) |
 | Lighthouse | Lighthouse 13.6.0 | Accessibility 100, Best Practices 100, SEO 100 on all 6 pages tested (`lighthouse/`) |
 | SC 1.4.3 and 1.4.11 contrast | `../design_system/contrast_check.py` on every token pair, plus manual check of the items axe flagged for review | 43 of 43 pairs pass. Lowest text pair 5.21:1 (disabled button), lowest UI pair 4.14:1 |
@@ -79,7 +79,6 @@ The first audit run was not clean. These were found by the tools and fixed in co
 
 These need a person and can't be fully automated:
 
-* **Official online validator:** paste the live URL into https://validator.w3.org/nu/ and save a screenshot to `w3c/` (the same checker was run locally, but the course asks for the official service).
 * **Screen reader spot check:** run T1 with NVDA (Windows) or VoiceOver (Mac) and note whether the add, error, and drop messages are read.
 
 ## Folder contents
