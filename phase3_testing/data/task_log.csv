@@ -1,8 +1,8 @@
 Participant_ID,System,Task_ID,Task_Order,Task_Completion_Time_sec,Task_Success,Assisted,Nav_Missteps,Dead_Clicks,Input_Errors,SEQ_Rating,Notes
-P01,Prototype,T1,1,,,,,,,,
-P01,Prototype,T2,2,,,,,,,,
-P01,eWeber,T1,3,,,,,,,,
-P01,eWeber,T2,4,,,,,,,,
+P01,Prototype,T1,1,33,1,0,0,0,0,7,Found buttons and layout easy to understand; filters simple to use
+P01,Prototype,T2,2,29,1,0,1,0,0,6,"Briefly unsure where the drop option was, clicked My Schedule and found it right away"
+P01,eWeber,T1,3,83,1,1,4,0,0,5,Overwhelmed by the search filters and tried to fill them all before searching; moderator said they were not required
+P01,eWeber,T2,4,37,1,1,1,0,0,6,Needed help finding the area where you choose web register or drop
 P02,eWeber,T2,1,,,,,,,,
 P02,eWeber,T1,2,,,,,,,,
 P02,Prototype,T2,3,,,,,,,,

@@ -1,6 +1,6 @@
 participant_id,Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9,Q10
-P01-PROTO,,,,,,,,,,
-P01-EWEBER,,,,,,,,,,
+P01-PROTO,5,2,5,1,5,1,5,1,5,2
+P01-EWEBER,3,5,4,3,5,2,3,3,2,4
 P02-PROTO,,,,,,,,,,
 P02-EWEBER,,,,,,,,,,
 P03-PROTO,,,,,,,,,,
