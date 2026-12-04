@@ -145,6 +145,7 @@ def main():
         vals = [r["SUS"] for r in sus if r["System"] == system]
         if not vals: continue
         m = st.mean(vals); ci = ci95(vals)
+        if ci: ci = (max(0.0, ci[0]), min(100.0, ci[1]))  # SUS can't go outside 0 to 100
         sus_sum.append({"System": system, "n": len(vals), "Mean_SUS": m, "SD": st.stdev(vals) if len(vals) > 1 else None,
                         "Min": min(vals), "Max": max(vals), "CI95_Low": ci[0] if ci else None, "CI95_High": ci[1] if ci else None,
                         "Grade": grade(m), "Adjective": adjective(m), "Percentile": percentile(m), "Acceptability": acceptability(m)})
@@ -228,7 +229,7 @@ def main():
         for p, v in pairs.items():
             if "Prototype" in v and "eWeber" in v and len(sus_sum) == 2:
                 ax.plot([0.33, 1.33], [v["eWeber"], v["Prototype"]], color="#cfccd6", zorder=2)
-        ax.axhline(68, ls="--", color="#0e6475"); ax.text(len(sus_sum) - 0.5, 70.5, "Industry average 68", color="#0e6475", ha="right", fontsize=9)
+        ax.axhline(68, ls="--", color="#0e6475"); ax.text(-0.42, 70, "Average SUS (68)", color="#0e6475", ha="left", fontsize=9)
         ax.set_xticks(range(len(sus_sum)), [s["System"] for s in sus_sum]); ax.set_ylim(0, 100); ax.set_ylabel("SUS score (0 to 100)")
         ax.set_title("System Usability Scale: mean, 95% CI, and each participant")
         fig.tight_layout(); fig.savefig(OUT / "chart_sus.png", dpi=200); plt.close(fig)

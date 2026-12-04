@@ -2,7 +2,7 @@
 
 > **Phase 3 live prototype:** https://kaden-13.github.io/Contextual-Research/phase3_prototype/
 > **Design system:** https://kaden-13.github.io/Contextual-Research/phase3_prototype/styleguide.html
-> **Phase 3 Verification Report:** in progress (`phase3_report/`)
+> **Phase 3 Verification Report:** [`phase3_report/Phase3_Verification_Report.pdf`](phase3_report/Phase3_Verification_Report.pdf) ([Markdown version](phase3_report/Phase3_Verification_Report.md))
 
 ## Phase 3: High Fidelity Prototype and Verification
 
@@ -11,6 +11,10 @@
 | `phase3_prototype/` | Responsive high fidelity prototype source (HTML5, CSS3, JavaScript), see its `README.md` |
 | `phase3_prototype/design_system/` | Typography scale, color palette, spacing grid, component states, contrast checker |
 | `phase3_prototype/audit/` | W3C validation, axe, Lighthouse, target size, keyboard, and label audit results |
+| `phase3_testing/` | Summative test plan, raw session data (3 participants, eWeber vs prototype), SUS scoring and analysis |
+| `phase3_report/` | Final Verification Report (PDF and Markdown) and figures |
+
+**Headline results:** SUS rose from 58.3 on eWeber to 97.5 on the prototype (+39.2, all 3 participants improved), tasks took 41% less time with 80% fewer errors, and the prototype has 0 W3C errors, 0 axe violations, and Lighthouse Accessibility 100.
 
 ---
 
