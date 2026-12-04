@@ -3,10 +3,10 @@ P01,Prototype,T1,1,33,1,0,0,0,0,7,Found buttons and layout easy to understand; f
 P01,Prototype,T2,2,29,1,0,1,0,0,6,"Briefly unsure where the drop option was, clicked My Schedule and found it right away"
 P01,eWeber,T1,3,83,1,1,4,0,0,5,Overwhelmed by the search filters and tried to fill them all before searching; moderator said they were not required
 P01,eWeber,T2,4,37,1,1,1,0,0,6,Needed help finding the area where you choose web register or drop
-P02,eWeber,T2,1,,,,,,,,
-P02,eWeber,T1,2,,,,,,,,
-P02,Prototype,T2,3,,,,,,,,
-P02,Prototype,T1,4,,,,,,,,
+P02,eWeber,T2,1,21,1,0,0,0,0,7,"Knew where to look and what to do, but the eWeber session window would not let him drop and he had to refresh the window (system problem, not a user error)"
+P02,eWeber,T1,2,35,1,0,0,0,0,6,Had registered before and knew what to type and look for
+P02,Prototype,T2,3,13,1,0,0,0,0,7,Found the schedule and the class to drop fast
+P02,Prototype,T1,4,22,1,0,0,0,0,7,Liked the design and thought it was smooth
 P03,Prototype,T1,1,,,,,,,,
 P03,Prototype,T2,2,,,,,,,,
 P03,eWeber,T1,3,,,,,,,,
