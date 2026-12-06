@@ -8,7 +8,7 @@
 
 | Deliverable | Link |
 | --- | --- |
-| Slide deck with speaker notes (12 slides) | [View the deck](ADD_DECK_LINK) (viewing and commenting on) |
+| Slide deck with speaker notes (12 slides) | [View the deck in Google Slides](https://docs.google.com/presentation/d/1TJDk3MJdjJ-FjFXPdTN2z316L6F2p89uwkl9PGwHFh4/edit?usp=sharing) (open to Weber State accounts) |
 | Exported PDF with speaker notes visible | [`final_showcase/Final_Presentation_With_Notes.pdf`](final_showcase/Final_Presentation_With_Notes.pdf) |
 | 1 minute elevator pitch video (60 seconds, 75 max) | [Watch the pitch](ADD_PITCH_VIDEO_LINK) · [script](final_showcase/Elevator_Pitch_Script.md) |
 | Live Phase 3 interactive prototype | https://kaden-13.github.io/Contextual-Research/phase3_prototype/ |
