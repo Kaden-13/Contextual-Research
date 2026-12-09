@@ -10,7 +10,7 @@
 | --- | --- |
 | Slide deck with speaker notes (12 slides) | [View the deck in Google Slides](https://docs.google.com/presentation/d/1TJDk3MJdjJ-FjFXPdTN2z316L6F2p89uwkl9PGwHFh4/edit?usp=sharing) (open to Weber State accounts) |
 | Exported PDF with speaker notes visible | [`final_showcase/Final_Presentation_With_Notes.pdf`](final_showcase/Final_Presentation_With_Notes.pdf) |
-| 1 minute elevator pitch video (60 seconds, 75 max) | [Watch the pitch](ADD_PITCH_VIDEO_LINK) · [script](final_showcase/Elevator_Pitch_Script.md) |
+| 1 minute elevator pitch video (60 seconds, 75 max) | [Watch the pitch (50 seconds)](final_showcase/Elevator_Pitch_Kaden_Donaldson.mp4) · [script](final_showcase/Elevator_Pitch_Script.md) |
 | Live Phase 3 interactive prototype | https://kaden-13.github.io/Contextual-Research/phase3_prototype/ |
 | Design system and style guide | https://kaden-13.github.io/Contextual-Research/phase3_prototype/styleguide.html |
 | Post-mortem reflection | [Bottom of this README](#post-mortem-reflection-final-showcase) |
@@ -24,7 +24,7 @@
 | **Phase 1:** Usability Audit | [`01_problem_statement/`](01_problem_statement/), [`02_user_research/`](02_user_research/), [`03_heuristic_evaluation/`](03_heuristic_evaluation/), [`04_accessibility_audit/`](04_accessibility_audit/), [`05_report/`](05_report/), [`screenshots/`](screenshots/) | [`Phase1_Usability_Audit.pdf`](05_report/Phase1_Usability_Audit.pdf) |
 | **Phase 2:** IA Blueprint | [`IA_Mapping/`](IA_Mapping/) (card sort, sitemaps, user flows, wireframes, semantic HTML plan), [`experiment_design/`](experiment_design/) (Lab 04) | [`Phase2_IA_Blueprint.pdf`](IA_Mapping/06_report/Phase2_IA_Blueprint.pdf) |
 | **Phase 3:** Prototype and Verification | [`phase3_prototype/`](phase3_prototype/), [`phase3_testing/`](phase3_testing/), [`phase3_report/`](phase3_report/) | [`Phase3_Verification_Report.pdf`](phase3_report/Phase3_Verification_Report.pdf) |
-| **Final Showcase** | [`final_showcase/`](final_showcase/) | Deck PDF with notes, pitch script |
+| **Final Showcase** | [`final_showcase/`](final_showcase/) | Deck PDF with notes, pitch video, pitch script |
 
 ### Deck accessibility check
 
